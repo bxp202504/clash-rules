@@ -1,0 +1,6 @@
+payload:
+  # 匹配 hnmzq.com 以及所有的二级域名（micro-gateway、mzqpic 等）
+  - '+.hnmzq.com'
+
+  # 匹配 tutianads.com 以及所有的二级域名（api 等）
+  - '+.tutianads.com'
