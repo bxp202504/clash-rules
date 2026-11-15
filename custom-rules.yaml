@@ -4,4 +4,6 @@ payload:
 
   # 匹配 tutianads.com 以及所有的二级域名（api 等）
   - '+.tutianads.com'
+
+  # 匹配 shudong.asia 以及所有的二级域名
   - '+.shudong.asia'
